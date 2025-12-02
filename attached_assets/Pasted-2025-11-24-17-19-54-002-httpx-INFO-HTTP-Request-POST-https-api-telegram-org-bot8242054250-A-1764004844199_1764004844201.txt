@@ -1,0 +1,34 @@
+2025-11-24 17:19:54,002 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/deleteWebhook "HTTP/1.1 200 OK"
+2025-11-24 17:19:54,006 - telegram.ext.Application - INFO - Application started
+2025-11-24 17:19:55,318 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:19:58,421 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:19:59,149 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:19:59,150 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:19:59,400 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:19:59,401 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:19:59,591 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:19:59,592 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:20:00,346 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:00,347 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:20:00,699 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:00,700 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:20:01,007 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:01,009 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:20:01,122 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:01,123 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:20:01,441 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:01,442 - __main__ - ERROR - ❌ Handler exception: AttributeError: 'Message' object has no attribute 'voice_chat_started'
+2025-11-24 17:20:02,544 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:05,648 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:06,754 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:09,857 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:10,961 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:14,064 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:15,168 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:18,273 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:19,376 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:22,480 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:23,583 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:26,686 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:27,789 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 17:20:30,893 - h

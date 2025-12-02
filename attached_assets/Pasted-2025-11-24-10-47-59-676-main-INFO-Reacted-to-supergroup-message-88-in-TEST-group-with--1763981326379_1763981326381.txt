@@ -1,0 +1,33 @@
+2025-11-24 10:47:59,676 - __main__ - INFO - ✅ Reacted to supergroup message 88 in TEST group with 👏
+2025-11-24 10:48:00,108 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 10:48:00,523 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/setMessageReaction "HTTP/1.1 200 OK"
+2025-11-24 10:48:01,038 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 10:48:01,143 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChat "HTTP/1.1 200 OK"
+2025-11-24 10:48:01,250 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMemberCount "HTTP/1.1 200 OK"
+2025-11-24 10:48:01,356 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMember "HTTP/1.1 200 OK"
+2025-11-24 10:48:01,648 - __main__ - INFO - ✅ Reacted to supergroup message 89 in TEST group with 👍
+2025-11-24 10:48:02,429 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/setMessageReaction "HTTP/1.1 400 Bad Request"
+2025-11-24 10:48:02,430 - __main__ - ERROR - ❌ Error reacting to message: Reaction_invalid
+2025-11-24 10:48:03,273 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/setMessageReaction "HTTP/1.1 200 OK"
+2025-11-24 10:48:03,890 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChat "HTTP/1.1 200 OK"
+2025-11-24 10:48:03,996 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMemberCount "HTTP/1.1 200 OK"
+2025-11-24 10:48:04,101 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMember "HTTP/1.1 200 OK"
+2025-11-24 10:48:04,392 - __main__ - INFO - ✅ Reacted to supergroup message 91 in TEST group with 🎉
+2025-11-24 10:48:05,233 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/setMessageReaction "HTTP/1.1 200 OK"
+2025-11-24 10:48:05,844 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChat "HTTP/1.1 200 OK"
+2025-11-24 10:48:05,950 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMemberCount "HTTP/1.1 200 OK"
+2025-11-24 10:48:06,055 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMember "HTTP/1.1 200 OK"
+2025-11-24 10:48:06,349 - __main__ - INFO - ✅ Reacted to supergroup message 92 in TEST group with 👏
+2025-11-24 10:48:07,178 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/setMessageReaction "HTTP/1.1 200 OK"
+2025-11-24 10:48:07,794 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChat "HTTP/1.1 200 OK"
+2025-11-24 10:48:07,902 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMemberCount "HTTP/1.1 200 OK"
+2025-11-24 10:48:08,008 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMember "HTTP/1.1 200 OK"
+2025-11-24 10:48:08,299 - __main__ - INFO - ✅ Reacted to supergroup message 93 in TEST group with 👏
+2025-11-24 10:48:09,165 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/setMessageReaction "HTTP/1.1 200 OK"
+2025-11-24 10:48:09,796 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChat "HTTP/1.1 200 OK"
+2025-11-24 10:48:09,901 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMemberCount "HTTP/1.1 200 OK"
+2025-11-24 10:48:10,010 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getChatMember "HTTP/1.1 200 OK"
+2025-11-24 10:48:10,310 - __main__ - INFO - ✅ Reacted to supergroup message 94 in TEST group with 🎉
+2025-11-24 10:48:11,146 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 10:48:21,255 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 10:48:31,364 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-

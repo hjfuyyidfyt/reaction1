@@ -1,0 +1,19 @@
+2025-11-24 18:08:58,489 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:01,594 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:02,701 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:03,076 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:03,077 - __main__ - INFO - 📨 [19] Message 481 from TEST CHANNEL
+2025-11-24 18:09:03,453 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:03,454 - __main__ - INFO - 📨 [20] Message 482 from TEST CHANNEL
+2025-11-24 18:09:03,789 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:03,790 - __main__ - INFO - 📨 [21] Message 483 from TEST CHANNEL
+2025-11-24 18:09:04,094 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:04,095 - __main__ - INFO - 📨 [22] Message 484 from TEST CHANNEL
+2025-11-24 18:09:04,410 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:04,411 - __main__ - INFO - 📨 [23] Message 485 from TEST CHANNEL
+2025-11-24 18:09:05,515 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:08,620 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:09,729 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:12,834 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:13,941 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8242054250:AAGtR-M59TWIibS9vXHsxE5Ej_Zmw9AxhbY/getUpdates "HTTP/1.1 200 OK"
+2025-11-24 18:09:17,052 - httpx - INFO - HTTP Request: POST https://api.telegram.or

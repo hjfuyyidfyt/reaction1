@@ -1,0 +1,64 @@
+2025-11-24 18:38:58,877 - __main__ - INFO - ✅ Configuration cache loaded
+2025-11-24 18:38:58,943 - __main__ - INFO - ✅ Bot initialized!
+2025-11-24 18:38:58,943 - __main__ - INFO - ⚙️ Thread Pool: 100 workers | FIRE-AND-FORGET (zero thread blocking)
+2025-11-24 18:38:58,943 - __main__ - INFO - ⚙️ Reaction Queue: SUPERFAST processor (~100 reactions/sec)
+2025-11-24 18:38:58,943 - __main__ - INFO - ⚙️ Capture: 100% NO message loss | Instant queue submission
+2025-11-24 18:38:58,943 - __main__ - INFO - ⚙️ Retry: 4 attempts × 4s timeout | AGGRESSIVE
+2025-11-24 18:38:58,943 - __main__ - INFO - 👑 Admin: /panel | User ID: 8026163028
+2025-11-24 18:38:58,943 - __main__ - INFO - 🚀 Starting bot polling...
+2025-11-24 18:38:59,260 - __main__ - INFO - ✅ Main loop registered for thread workers
+2025-11-24 18:38:59,260 - __main__ - INFO - ✅ Reaction queue processor started (rate limited)
+2025-11-24 18:38:59,260 - __main__ - INFO - 🔄 Queue processor starting...
+2025-11-24 18:47:56,768 - __main__ - INFO - 📨 [1] Message 618 from TEST group
+2025-11-24 18:48:33,115 - __main__ - INFO - 📨 [2] Message 619 from TEST group
+2025-11-24 18:48:33,717 - __main__ - INFO - ✅ [1] Message 619 got ❤️
+2025-11-24 18:48:37,884 - __main__ - INFO - 📨 [3] Message 620 from TEST group
+2025-11-24 18:48:38,240 - __main__ - INFO - ✅ [2] Message 620 got 😍
+2025-11-24 18:48:40,249 - __main__ - INFO - 📨 [4] Message 621 from TEST group
+2025-11-24 18:48:40,628 - __main__ - INFO - ✅ [3] Message 621 got ❤️
+2025-11-24 18:48:42,691 - __main__ - INFO - 📨 [5] Message 622 from TEST group
+2025-11-24 18:48:42,997 - __main__ - INFO - ✅ [4] Message 622 got 🎉
+2025-11-24 18:48:44,667 - __main__ - INFO - 📨 [6] Message 623 from TEST group
+2025-11-24 18:48:45,010 - __main__ - INFO - ✅ [5] Message 623 got 👏
+2025-11-24 18:48:46,745 - __main__ - INFO - 📨 [7] Message 624 from TEST group
+2025-11-24 18:48:47,073 - __main__ - INFO - ✅ [6] Message 624 got 💯
+2025-11-24 18:48:48,037 - __main__ - INFO - 📨 [8] Message 625 from TEST group
+2025-11-24 18:48:48,407 - __main__ - INFO - ✅ [7] Message 625 got 👍
+2025-11-24 18:48:49,664 - __main__ - INFO - 📨 [9] Message 626 from TEST group
+2025-11-24 18:48:50,003 - __main__ - INFO - ✅ [8] Message 626 got 💯
+2025-11-24 18:48:50,642 - __main__ - INFO - 📨 [10] Message 627 from TEST group
+2025-11-24 18:48:51,015 - __main__ - INFO - ✅ [9] Message 627 got 👍
+2025-11-24 18:48:51,655 - __main__ - INFO - 📨 [11] Message 628 from TEST group
+2025-11-24 18:48:51,904 - __main__ - INFO - 📨 [12] Message 629 from TEST group
+2025-11-24 18:48:52,003 - __main__ - INFO - ✅ [10] Message 628 got 🎉
+2025-11-24 18:48:52,645 - __main__ - INFO - 📨 [13] Message 630 from TEST group
+2025-11-24 18:48:52,752 - __main__ - INFO - 📨 [14] Message 631 from TEST group
+2025-11-24 18:48:53,016 - __main__ - INFO - ✅ [11] Message 629 got 😍
+2025-11-24 18:48:53,656 - __main__ - INFO - 📨 [15] Message 632 from TEST group
+2025-11-24 18:48:53,771 - __main__ - INFO - 📨 [16] Message 633 from TEST group
+2025-11-24 18:48:53,772 - __main__ - INFO - 📨 [17] Message 634 from TEST group
+2025-11-24 18:48:53,773 - __main__ - INFO - 📨 [18] Message 635 from TEST group
+2025-11-24 18:48:53,885 - __main__ - INFO - 📨 [19] Message 636 from TEST group
+2025-11-24 18:48:53,983 - __main__ - INFO - ✅ [12] Message 630 got 😍
+2025-11-24 18:48:54,623 - __main__ - INFO - 📨 [20] Message 637 from TEST group
+2025-11-24 18:48:54,729 - __main__ - INFO - 📨 [21] Message 638 from TEST group
+2025-11-24 18:48:54,729 - __main__ - INFO - 📨 [22] Message 639 from TEST group
+2025-11-24 18:48:54,886 - __main__ - INFO - 📨 [23] Message 640 from TEST group
+2025-11-24 18:48:55,276 - __main__ - INFO - 📨 [24] Message 641 from TEST group
+2025-11-24 18:48:55,431 - __main__ - INFO - ✅ [13] Message 632 got 💯
+2025-11-24 18:48:56,174 - __main__ - INFO - 📨 [25] Message 642 from TEST group
+2025-11-24 18:48:56,174 - __main__ - INFO - 📨 [26] Message 643 from TEST group
+2025-11-24 18:48:56,175 - __main__ - INFO - 📨 [27] Message 644 from TEST group
+2025-11-24 18:48:56,177 - __main__ - INFO - 📨 [28] Message 645 from TEST group
+2025-11-24 18:48:56,451 - __main__ - INFO - ✅ [14] Message 633 got ❤️
+2025-11-24 18:48:57,424 - __main__ - INFO - ✅ [15] Message 634 got 😍
+2025-11-24 18:48:58,516 - __main__ - INFO - ✅ [16] Message 635 got 😍
+2025-11-24 18:48:59,795 - __main__ - INFO - ✅ [17] Message 637 got 🎉
+2025-11-24 18:49:00,746 - __main__ - INFO - ✅ [18] Message 638 got 🎉
+2025-11-24 18:49:02,193 - __main__ - INFO - ✅ [19] Message 639 got 🎉
+2025-11-24 18:49:03,164 - __main__ - INFO - ✅ [20] Message 640 got 👍
+2025-11-24 18:49:04,172 - __main__ - INFO - ✅ [21] Message 641 got 🎉
+2025-11-24 18:49:05,185 - __main__ - INFO - ✅ [22] Message 642 got 😍
+2025-11-24 18:49:06,180 - __main__ - INFO - ✅ [23] Message 643 got ❤️
+2025-11-24 18:49:07,188 - __main__ - INFO - ✅ [24] Message 644 got 👏
+2025-11-24 18:49:08,176 - __main__ - INFO - ✅ [25] Message 645 got 👍
